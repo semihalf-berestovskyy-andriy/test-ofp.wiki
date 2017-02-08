@@ -1,7 +1,7 @@
 = OpenFastPath performance measurement procedure
 :toc:
 
-This is a copy of OFP performance measurement procedure.odt
+This is a copy of OFP performance measurement procedure.odt by Sorin Vultureanu, ENEA.
 
 OpenFastPath (OFP) is a high performance data-plane stack designed to
 scale linearly on multi-core and to have the best performance per core.
